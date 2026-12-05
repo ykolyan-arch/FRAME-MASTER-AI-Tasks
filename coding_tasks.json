@@ -1,0 +1,13 @@
+{
+  "format": "fm_coding_feed_1",
+  "tasks": [
+    {
+      "format": "fm_coding_task_1",
+      "id": "fm-code-001",
+      "kind": "code_candidate",
+      "payload": {
+        "case": "rectangular-membrane-side-topology-v1"
+      }
+    }
+  ]
+}
