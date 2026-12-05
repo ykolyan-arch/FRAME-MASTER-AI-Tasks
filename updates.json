@@ -1,4 +1,7 @@
 {
   "format": "fm_update_channel_1",
-  "release": null
+  "release": {
+    "generation": 6,
+    "sha256": "f4fb2a6f9f7845ed1ffb120fae93e2ae996aa96413e103496faf14626bb07558"
+  }
 }
