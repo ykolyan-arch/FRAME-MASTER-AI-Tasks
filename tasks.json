@@ -1,0 +1,32 @@
+{
+  "format": "fm_task_feed_1",
+  "tasks": [
+    {
+      "format": "fm_task_1",
+      "id": "github-cut-001",
+      "kind": "stock_cut",
+      "payload": {
+        "stock_mm": 6000,
+        "kerf_mm": 3,
+        "pieces": [
+          {
+            "length_mm": 2400,
+            "count": 4
+          },
+          {
+            "length_mm": 1500,
+            "count": 4
+          },
+          {
+            "length_mm": 1100,
+            "count": 4
+          },
+          {
+            "length_mm": 800,
+            "count": 4
+          }
+        ]
+      }
+    }
+  ]
+}
