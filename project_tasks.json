@@ -1,0 +1,13 @@
+{
+  "format": "fm_project_feed_1",
+  "tasks": [
+    {
+      "format": "fm_project_task_1",
+      "id": "fm-house-001",
+      "kind": "training_house",
+      "payload": {
+        "case": "training-5000x4000"
+      }
+    }
+  ]
+}
