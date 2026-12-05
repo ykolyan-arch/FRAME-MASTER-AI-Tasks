@@ -1,0 +1,24 @@
+{
+  "format": "fm_coding_feed_2",
+  "tasks": [
+    {
+      "format": "fm_coding_task_2",
+      "id": "fm-code-002",
+      "kind": "code_candidate",
+      "payload": {
+        "case": "rectangular-membrane-side-topology-v1",
+        "strategy": "adaptive",
+        "retry_of": "fm-code-001"
+      }
+    },
+    {
+      "format": "fm_coding_task_2",
+      "id": "fm-code-003",
+      "kind": "code_candidate",
+      "payload": {
+        "case": "bridge-layout-multiset-v1",
+        "strategy": "adaptive"
+      }
+    }
+  ]
+}
